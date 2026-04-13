@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:stretchColumns="*">
+
+    <!-- Row 1 (Full Width) -->
+    <TableRow>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Row1"
+            android:layout_span="3"/>
+    </TableRow>
+
+    <!-- Row 2 (2 Columns) -->
+    <TableRow>
+        <Button
+            android:layout_height="60dp"
+            android:text="Row2 Col1"
+            android:layout_span="1"/>
+
+        <Button
+            android:layout_height="60dp"
+            android:text="Row2 Col2"
+            android:layout_span="2"/>
+    </TableRow>
+
+    <!-- Row 3 (3 Equal Columns) -->
+    <TableRow>
+        <Button
+            android:layout_height="60dp"
+            android:text="Row3 Col1"/>
+
+        <Button
+            android:layout_height="60dp"
+            android:text="Row3 Col2"/>
+
+        <Button
+            android:layout_height="60dp"
+            android:text="Row3 Col3"/>
+    </TableRow>
+
+    <!-- Row 4 (Full Width) -->
+    <TableRow>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Row4"
+            android:layout_span="3"/>
+    </TableRow>
+
+</TableLayout>
